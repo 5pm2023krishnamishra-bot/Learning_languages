@@ -15,3 +15,8 @@ for el in range(1,5):
     print(el)
 for el in range (1,5,2):
     print(el)
+
+# pass statement 
+# pass is a null statement that does nothing. It is used as a placeholder for future code.
+for i in range(5):
+    pass
