@@ -1,5 +1,7 @@
-for num in range(4,11,2):
-   print(num)
-print("loop over")   
+nums = [1,2,3,4,5]
+veggies = ['potato','brinjal','Ladyfinger','cucumber']
+for val in nums :
+    print(val)
 
-
+for val in veggies:
+    print(val)
