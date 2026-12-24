@@ -5,3 +5,13 @@ for val in nums :
 
 for val in veggies:
     print(val)
+
+# range()
+# range functions returns a sequence of numbers, starting from 0 by  default, and increase by 1 (by default), and stops before a specified number.
+# range(start,stop,step)
+for el in range(5):
+    print(el)
+for el in range(1,5):
+    print(el)
+for el in range (1,5,2):
+    print(el)
