@@ -16,6 +16,9 @@ data=f.read(7)#reads first seven letters of a file.
 line1=f.readline()#reads one line at a time.
 print(data)
 print(line1)
+f.close()
 
-
-
+# Writing to a file
+f=open('sample.txt','w')
+f.write("I want to learn JavaScript tomorrow" "\nHello , how are you")
+f.close()
